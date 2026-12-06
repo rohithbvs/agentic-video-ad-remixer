@@ -4,12 +4,13 @@ Event-driven **AI creative strategy + automated vertical ad video editing**: pro
 
 ## Demo
 
-<video src="docs/demo.mp4" controls width="720">
-  <a href="docs/demo.mp4">Download / open demo.mp4</a>
-</video>
+GitHub README does **not** inline-play committed MP4s (the `<video>` tag is sanitized). Use the preview below — click to open/play the recording:
 
-UI walkthrough: submit brief → Kafka pipeline → output / refine → Google Ads publish.  
-File: [`docs/demo.mp4`](docs/demo.mp4) (~1.2 MB).
+[![Demo — click to play](docs/demo-poster.jpg)](docs/demo.mp4)
+
+**[▶ Play demo video](docs/demo.mp4)** (~1.2 MB) · UI walkthrough: submit brief → pipeline → output / refine → Google Ads publish
+
+> Tip for a true in-README player: upload the same clip to YouTube/Loom and paste that link, or drag-drop the MP4 into a GitHub issue comment (GitHub hosts an embeddable URL you can paste here).
 
 ---
 
