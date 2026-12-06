@@ -1,0 +1,26 @@
+{
+  "idempotency_key": "campaign_hydraglow_demo_01",
+  "product_brief": {
+    "brand": "HydraGlow",
+    "product": "Electrolyte Hydration Stick",
+    "target_audience": "Busy remote workers & morning runners",
+    "value_prop": "Zero sugar, 3x electrolytes, fixes 3 PM brain fog in 10 minutes",
+    "cta": "Get 20% Off Starter Pack ->"
+  },
+  "winning_ad_benchmarks": [
+    {
+      "ad_id": "ad_104",
+      "hook_text": "Still drinking 3 coffees before noon?",
+      "thumbstop_rate": 0.42,
+      "ctr": 0.028,
+      "roas": 3.4
+    },
+    {
+      "ad_id": "ad_209",
+      "hook_text": "Why you crash at 3 PM every single day",
+      "thumbstop_rate": 0.38,
+      "ctr": 0.024,
+      "roas": 3.1
+    }
+  ]
+}
